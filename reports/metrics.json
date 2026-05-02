@@ -1,0 +1,54 @@
+{
+    "Logistic_Regression": {
+        "accuracy": 0.8363,
+        "precision": 0.9726,
+        "recall": 0.578,
+        "f1_score": 0.7251,
+        "roc_auc": 0.8744,
+        "confusion_matrix": {
+            "tn": 61677,
+            "fp": 604,
+            "fn": 15666,
+            "tp": 21460
+        }
+    },
+    "Random_Forest": {
+        "accuracy": 0.8406,
+        "precision": 0.9844,
+        "recall": 0.5825,
+        "f1_score": 0.7319,
+        "roc_auc": 0.8372,
+        "confusion_matrix": {
+            "tn": 61939,
+            "fp": 342,
+            "fn": 15499,
+            "tp": 21627
+        }
+    },
+    "XGBoost": {
+        "accuracy": 0.7956,
+        "precision": 0.8471,
+        "recall": 0.5525,
+        "f1_score": 0.6688,
+        "roc_auc": 0.8164,
+        "confusion_matrix": {
+            "tn": 58579,
+            "fp": 3702,
+            "fn": 16615,
+            "tp": 20511
+        }
+    },
+    "XGBoost_Calibrated": {
+        "accuracy": 0.8313,
+        "precision": 1.0,
+        "recall": 0.5484,
+        "f1_score": 0.7083,
+        "roc_auc": 0.8281,
+        "confusion_matrix": {
+            "tn": 62281,
+            "fp": 0,
+            "fn": 16766,
+            "tp": 20360
+        }
+    }
+}
